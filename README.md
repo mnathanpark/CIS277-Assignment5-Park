@@ -12,10 +12,10 @@ When a parent is recorded: A vertex is marked visited and its parent is saved at
 
 Where DFS returns: DFS is a recursive helper. It marks the current vertex and records it on first entry, then loops over its neighbors in ascending order and recurses into each unvisited one. When a call has no unvisited neighbors left, its loop ends and it returns to the call that invoked it. That caller then resumes its own neighbor loop at the next neighbor.
 
-Campus graph
-  B ── A ── C
-  |         |
-  D ─────── E ── F
+Campus graph. 
+B ── A ── C. 
+|         |. 
+D ─────── E ── F. 
 
 Buildings A B C D E F have IDs 0 to 5. Walkways: A-B, A-C, B-D, C-E, D-E, E-F.
 
