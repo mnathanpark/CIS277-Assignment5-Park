@@ -14,8 +14,8 @@ Where DFS returns: DFS is a recursive helper. It marks the current vertex and re
 
 Campus graph  
 B ── A ── C  
-|         |  
-D ─────── E ── F
+|&emsp;&emsp;|  
+D ──── E ── F
 
 Buildings A B C D E F have IDs 0 to 5. Walkways: A-B, A-C, B-D, C-E, D-E, E-F.
 
